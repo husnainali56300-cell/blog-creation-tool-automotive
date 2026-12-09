@@ -1,0 +1,22 @@
+# Track only the base: instructions, rules (skills) and scripts. Blog data stays out.
+/*
+!/.gitignore
+!/CLAUDE.md
+!/PIPELINE.md
+!/HANDOFF-jefferson-ford-f150.md
+!/rules/
+!/scripts/
+
+# Data file types, even inside rules/ and scripts/
+*.pdf
+*.docx
+*.txt
+*.html
+*.xml
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.zip
+__pycache__/
